@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirection en cours…</title>
+  <!-- Redirection immédiate vers Gophish -->
+  <meta http-equiv="refresh" content="0; url=http://TON_IP_GOPHISH:8080">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: #f5f6f8;
+      color: #333;
+    }
+    .box {
+      text-align: center;
+      padding: 24px;
+    }
+    .spinner {
+      width: 32px;
+      height: 32px;
+      border: 3px solid #ddd;
+      border-top-color: #1877f2;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin: 0 auto 16px;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    a { color: #1877f2; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="spinner"></div>
+    <p>Chargement en cours…</p>
+    <p><small>Si la page ne s'affiche pas, <a href="http://TON_IP_GOPHISH:8080">cliquez ici</a>.</small></p>
+  </div>
+
+  <script>
+    // Redirection de secours (si le meta refresh est bloqué)
+    window.location.replace("http://TON_IP_GOPHISH:8080");
+  </script>
+</body>
+</html>
